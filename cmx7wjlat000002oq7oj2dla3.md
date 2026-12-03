@@ -2,7 +2,7 @@
 title: "Beyond the Chatbot: Engineering Always-On Personal AI Agents"
 datePublished: 2026-12-03T18:42:32.141Z
 cuid: cmx7wjlat000002oq7oj2dla3
-slug: beyond-the-chatbot-engineering-always-on-personal-ai-agents
+slug: article-2026-12-04-0341
 cover: https://cdn.hashnode.com/uploads/covers/62d5556b2f40e31decd90345/db47515b-8410-4b13-8670-e47ceb341a85.jpg
 tags: python, software-architecture, automation, devops, ai-agents
 
